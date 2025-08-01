@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO LIST</title>
+    <link rel="icon" type="image/jpg" href="to-do-list icon.jpg">
+    <link rel="stylesheet" href="todo.css" />
+</head>
+<body>
+    <div class="container" id="taskForm" placeholder="Task Name" autocomplete="off"></id=>
+    <h1>Task Manager</h1>
+    <form id="taskForm">
+      <input type="text" id="taskName" placeholder="Task Name" required />
+      <input type="date" id="startDate" required />
+      <input type="date" id="dueDate" required />
+      <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+      <select id="status">
+        <option value="To Do">To Do</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Done">Done</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+     <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Start Date</th>
+          <th>Due Date</th>
+          <th>Priority</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="taskTable"></tbody>
+    </table>
+  </div>
+
+    
+    <script src="todo.js"></script>
+</body>
+</html>
